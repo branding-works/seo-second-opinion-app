@@ -110,6 +110,8 @@ REFERENCE_MATERIALS: list[tuple[str, list[tuple[str, str, str]]]] = [
          "ブラウザの『戻る』ボタン操作を妨害する実装を spam policies の malicious practices 違反として新たに明文化した公式発表。施行開始は2026-06-15、サイト所有者は自社コードだけでなく広告タグ等サードパーティ由来の実装にも責任を負うと明記"),
         ("AI Mode and AI Overviews updates to explore the web (2026-10)", "https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/",
          "AI Mode / AI Overviews でのインラインリンク表示の継続的な増加、回答上部での『最も直接的に完了できるサイト』テスト表示、Preferred Sources 利用拡大 (年初比7倍超) 等を発表した Google 公式ブログ記事"),
+        ("A new resource for optimizing for generative AI in Google Search (2026-05)", "https://developers.google.com/search/blog/2026/05/a-new-resource-for-optimizing",
+         "生成AI検索機能向け最適化ガイド公開を告知した公式ブログ記事。AEO/GEOも実質『SEOの延長』であり、llms.txt設置・AI向けの文章書き換え・コンテンツのチャンク分割・AI専用の特別なスキーマは不要と明言 (既存のllms.txt否定発言 [Googler発言] を補強する一次情報)"),
     ]),
     ("Search Central ドキュメント", [
         ("Search Central ドキュメントトップ", "https://developers.google.com/search/docs?hl=ja",
@@ -122,6 +124,8 @@ REFERENCE_MATERIALS: list[tuple[str, list[tuple[str, str, str]]]] = [
          "ユーザーが特定サイトを『優先ソース』として選べる新機能の公式説明ページ"),
         ("Creating Helpful, Reliable, People-First Content", "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
          "Helpful Content (ユーザー第一のコンテンツ) の定義そのものを説明する公式ページ"),
+        ("Google Search's guidance on using generative AI content on your website", "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content",
+         "生成AIで作成したコンテンツの扱いに関する公式ガイダンス。価値を伴わない大量生成はscaled content abuseスパムポリシー違反になり得ると明記し、メタデータ (title, meta description, 構造化データ, alt属性含む) にも正確性を求める。複数のSEO専門媒体の報道によれば2026-10-01にファクトチェックの徹底を求める記述が追加された (この追加部分はGoogle公式ページの直接確認ではなく報道に基づくため[二次解説]扱いとする)"),
     ]),
     ("Search Central サポート", [
         ("Google SEO Help and Support", "https://developers.google.com/search/help",
@@ -142,6 +146,12 @@ REFERENCE_MATERIALS: list[tuple[str, list[tuple[str, str, str]]]] = [
          "Search Central公式LinkedIn開設 (2024-06-04) を発表したSearch Central Blog記事"),
         ("LinkedIn投稿例: 2026-05コアアップデート発表", "https://www.linkedin.com/posts/googlesearchcentral_google-search-status-dashboard-activity-7463253451183951873-SdbR",
          "Search Central公式LinkedInでの投稿の一例。2026-05コアアップデートのリリースをSearch Status Dashboardと合わせて発表"),
+        ("Nick Fox (Google SVP, Knowledge & Information) on X (2026-07)", "https://x.com/thefox/status/2078204609659912579",
+         "『AI機能経由で毎週数十億件のクリックをサイトに送っている』という投稿。分母(全体比)が開示されていない点が複数のSEOメディアから批判されている。下記『学術研究・第三者検証』の実験結果と対になる主張として参照する [Googler発言]"),
+    ]),
+    ("学術研究・第三者検証", [
+        ("Agarwal & Sen — Google AI Overviews and Publisher Traffic (フィールド実験, 2026)", "https://www.tse-fr.eu/sites/default/files/TSE/documents/sem2026/eco_platforms/agarwal_google_search_aio.pdf",
+         "Chrome拡張でAI Overviewsの表示/非表示をランダム化し米国1,000人超のユーザーで検証した実験研究。AI Overviews表示時に外部サイトへのクリックが約40%減少、ゼロクリック検索が約35%増加したと報告。⚠️ 査読前のワーキングペーパーであり確定的な学術的結論ではない。Googleの『クリックは安定/高品質化している』という公式発言 (上記Nick Fox発言等) と対立する独立検証として [論文] ラベルで引用する"),
     ]),
 ]
 

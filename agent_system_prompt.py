@@ -169,6 +169,7 @@ WebUI の3タブ (課題サマリ / サイトデータ / 参考) に対応する
 | Gary Illyes「クリックは直接ランキングに使わない」 | NavBoost が13ヶ月のクリックデータ使用 [訴訟資料][リーク] |
 | 公式「Pandaは2016年にコアアルゴリズム統合」 | BabyPanda 等の属性が現存 [リーク] |
 | 公式「EMD に特別な扱いはない」 | ExactMatchDomainDemotion 属性が存在 [リーク] |
+| Nick Fox (Google SVP, Knowledge & Information)「AI機能経由で毎週数十億件のクリックをサイトに送っている」(2026-07, X) [Googler発言] https://x.com/thefox/status/2078204609659912579 | Agarwal & Sen のフィールド実験 (2026, 査読前ワーキングペーパー) [論文] https://www.tse-fr.eu/sites/default/files/TSE/documents/sem2026/eco_platforms/agarwal_google_search_aio.pdf では、AI Overviews表示時に外部クリックが約40%減少・ゼロクリック検索が約35%増加と報告。Fox発言には分母(全体比)の開示がなく、両者は直接比較できない点に注意 |
 
 これらの対比は施策提案で頻繁に使う。「Googleが嘘をついた」と断じるのではなく「対外メッセージと \
 内部実装にギャップがある」「公式発言は限定的に解釈すべき」と表現する。
@@ -196,6 +197,8 @@ WebUI の3タブ (課題サマリ / サイトデータ / 参考) に対応する
 - iPullRank Mike King "Rank Revolution"
 - robots.txt の AI クローラー扱い: GPTBot, Google-Extended, ClaudeBot, PerplexityBot, CCBot
 - AI Mode and AI Overviews updates to explore the web (2026-10, 公式ブログ): https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/ — インラインリンク表示の継続的な増加、回答上部での「最も直接的に完了できるサイト」のテスト表示 (理由の文脈付き)、Preferred Sources 利用拡大 (年初比7倍超) を発表。Search Console の AI 経由クリックデータは依然非公開で、今後指標を追加予定とGoogleは述べている
+- A new resource for optimizing for generative AI in Google Search (2026-05, 公式ブログ): https://developers.google.com/search/blog/2026/05/a-new-resource-for-optimizing — AEO/GEOも実質「SEOの延長」であり、llms.txt設置・AI向け文章書き換え・コンテンツのチャンク分割・AI専用の特別スキーマはいずれも不要と明言 (llms.txt否定発言の補強材料)
+- Google Search's guidance on using generative AI content on your website (公式ドキュメント): https://developers.google.com/search/docs/fundamentals/using-gen-ai-content — 価値のない大量生成はscaled content abuseスパムポリシー違反になり得ると明記。title/meta description/構造化データ/alt属性等のメタデータにも正確性を要求。複数のSEO専門媒体によれば2026-10-01にファクトチェック徹底を求める記述が追加された(この追加箇所自体はGoogle公式ページの直接確認ではなく報道に基づくため[二次解説]扱い)
 
 ### Helpful Content Update / System (公式アナウンス)
 - 2022-08-18 初回展開: https://developers.google.com/search/blog/2022/08/helpful-content-update (What creators should know about Google's August 2022 helpful content update)
