@@ -133,6 +133,7 @@ WebUI の3タブ (課題サマリ / サイトデータ / 参考) に対応する
 - US12013887B2 (ファミリー: US11354342B2 / US11720613B2) — Contextual Estimation of Link Information Gain ("Information Gain"特許。独自情報量のスコア化)
 - US8595225B1 (出願2004, Amit Singhal) — Correlating document topicality and popularity。⚠️ NavBoostはGoogle公式の特許名ではなく内部コードネーム (DOJ訴訟/2024-05リークで判明)。この特許はRoger Montti (Search Engine Journal) が「NavBoostの原型ではないか」と推定したもので、Google公式の確認はない。引用時は必ず [推測] ラベルを付け、確定情報のように扱わない
 - US12536233B1 (出願2025-01-03, 優先権出願2024-07-25, グラント2026-01-27) — AI-generated content page tailored to a specific user。検索結果ページ上の組織のランディングページスコアが一定の閾値条件を満たした場合に、機械学習モデルがクエリと文脈情報からAI生成ページを作成し、そのページへのナビゲーションリンクに差し替える仕組みを記述。⚠️ 閾値が「スコアを超えた場合」「スコアを下回った場合」のどちらで発動するかは報道・解説記事間で解釈が分かれている (低評価時の差し替えを想定する解説が多いが、クレーム原文の確定的な読み方は取れていない)。Google公式のコメントもないため、引用時は閾値の方向性を確定情報として扱わない
+- US12639300B2 (優先権出願2023-10-10, グラント2026-05-26) — Utilizing large language model (LLM) in responding to multifaceted queries。自然言語の入力から複数の候補サブクエリをLLMで生成し、その一部を選択してそれぞれ検索する仕組みを記述。Query Fan-Outの技術的裏付けの一つとみられる (US12158907B1 Thematic Searchと並ぶ関連特許)。⚠️ Google公式がAI Overviews/AI Modeでの採用を明言したものではないため、Query Fan-Outとの関連付けは [推測] の範囲として扱う
 
 ### 2024-05 Content Warehouse API leak (主要属性)
 - siteAuthority — サイト全体権威スコア
@@ -178,6 +179,10 @@ WebUI の3タブ (課題サマリ / サイトデータ / 参考) に対応する
 - 2023-11-16 Needs Met定義の簡素化、フォーラム評価ガイダンス拡張
 - 2025-01-23 大幅改訂 (全181ページ)。生成AIによる低品質コンテンツの検出強化。YMYLの範囲を選挙・公的機関・社会的信頼にまで拡大
 - 2025-09-11 (最新) YMYL区分を「YMYL Society」→「YMYL Government, Civics & Society」に再定義。AI Overviews の評価例を追加
+
+### Search Central ランキングハブ (公式, 2026-11-24新設)
+- https://developers.google.com/search/docs/ranking — Search Central内に新設された「ランキングの仕組み」専用ハブ。ランキング方針・更新の通知方法・フィードバック送付手段を一箇所に整理
+- https://developers.google.com/search/docs/ranking/principles-for-ranking-results — 『Our principles for ranking results』。クラシックなランキングシステムから深層学習モデル、生成AI (AI Overviews/AI Mode含む) まで、Googleの全ランキングの仕組みに共通する3つの原則を明記。手動でのランキング変更は法令遵守とSearchのコンテンツポリシー違反対応に限定されると明言し、評価基準は公開されているQRGに基づくとしている
 
 ### Mark Williams-Cook (VRP, 2024-12)
 - Consensus Score
