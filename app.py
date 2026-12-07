@@ -68,6 +68,8 @@ REFERENCE_MATERIALS: list[tuple[str, list[tuple[str, str, str]]]] = [
          "⚠️ NavBoost自体はGoogleが命名した公式特許名ではなく、DOJ訴訟・2024-05リークで明らかになった内部コードネーム。この特許はRoger Montti (Search Engine Journal) が『NavBoostの原型ではないか』と推定したもので、Google公式には未確認 [推測]"),
         ("US12536233B1 — AI-generated content page tailored to a specific user", "https://patents.google.com/patent/US12536233B1/en",
          "検索結果ページ上の組織のランディングページスコアが一定の閾値条件を満たした場合に、機械学習モデルがクエリと文脈情報からAI生成ページを作成し、そのページへのナビゲーションリンクに差し替える仕組みを記述した特許 (出願2025-01-03、優先権出願2024-07-25、グラント2026-01-27)。⚠️ 閾値が『スコアを超えた場合』『スコアを下回った場合』のどちらで発動するかは報道・解説記事間で解釈が分かれており (例ではECサイトのランディングページ低評価時の差し替えを想定する解説が多い)、クレーム原文の確定的な読み方・Google公式のコメントはいずれも取れていない。引用時は閾値の方向性を確定情報として扱わない [特許]"),
+        ("US12639300B2 — Utilizing LLM in responding to multifaceted queries", "https://patents.google.com/patent/US12639300B2/en",
+         "自然言語の問い合わせから複数の候補サブクエリをLLMで生成し、その一部を選択してそれぞれ検索する仕組みを記述した特許 (優先権出願2023-10-10、グラント2026-05-26)。Query Fan-Out (US12158907B1 Thematic Searchと並ぶ関連特許) の技術的裏付けの一つとみられる。⚠️ Google公式がAI Overviews/AI Modeでの採用を明言したものではなく、関連付けは推測の範囲 [特許]"),
     ]),
     ("2024-05 リーク資料", [
         ("Content Warehouse API リファレンス (hexdocs mirror)", "https://hexdocs.pm/google_api_content_warehouse/0.4.0/api-reference.html",
@@ -122,6 +124,10 @@ REFERENCE_MATERIALS: list[tuple[str, list[tuple[str, str, str]]]] = [
          "ユーザーが特定サイトを『優先ソース』として選べる新機能の公式説明ページ"),
         ("Creating Helpful, Reliable, People-First Content", "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
          "Helpful Content (ユーザー第一のコンテンツ) の定義そのものを説明する公式ページ"),
+        ("Google Search Ranking Hub (2026-11新設)", "https://developers.google.com/search/docs/ranking",
+         "Search Central内に新設された『ランキングの仕組み』専用ハブ。ランキング方針・更新の通知方法・フィードバック送付手段を一箇所に整理した公式ページ"),
+        ("Our principles for ranking results (2026-11-24公開)", "https://developers.google.com/search/docs/ranking/principles-for-ranking-results",
+         "クラシックなランキングシステムから深層学習モデル、生成AI (AI Overviews/AI Mode含む) まで、Googleの全ランキングの仕組みに共通する3つの原則を明記した公式ページ。手動でのランキング変更は法令遵守とSearchのコンテンツポリシー違反対応に限定されると明言"),
     ]),
     ("Search Central サポート", [
         ("Google SEO Help and Support", "https://developers.google.com/search/help",
