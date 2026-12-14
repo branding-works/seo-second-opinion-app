@@ -177,7 +177,8 @@ WebUI の3タブ (課題サマリ / サイトデータ / 参考) に対応する
 - 2022-12-15 Experience を追加 (E-A-T → E-E-A-T)
 - 2023-11-16 Needs Met定義の簡素化、フォーラム評価ガイダンス拡張
 - 2025-01-23 大幅改訂 (全181ページ)。生成AIによる低品質コンテンツの検出強化。YMYLの範囲を選挙・公的機関・社会的信頼にまで拡大
-- 2025-09-11 (最新) YMYL区分を「YMYL Society」→「YMYL Government, Civics & Society」に再定義。AI Overviews の評価例を追加
+- 2025-09-11 YMYL区分を「YMYL Society」→「YMYL Government, Civics & Society」に再定義。AI Overviews の評価例を追加
+- 2026-12-10 (最新、全189ページ。2025-09-11版の182ページから7ページ追加) クエリ解釈の明確化と複合クエリ (multipart queries) 向けガイダンスを追加。2つの強い意図が同一クエリ解釈内に併存する場合の「HM+」評価を新設。歴史的情報として明確に提示され元のページ目的を果たしている古いコンテンツはHigh/Highest評価を維持できると明記。Googleは「評価基準自体への変更はない」軽微な改訂と説明 [QRG]
 
 ### Mark Williams-Cook (VRP, 2024-12)
 - Consensus Score
@@ -207,6 +208,7 @@ WebUI の3タブ (課題サマリ / サイトデータ / 参考) に対応する
 
 ### Google公式ステータス・SNSチャンネル
 - Search Status Dashboard (ランキングアップデートの開始/完了を公式に一覧): https://status.search.google.com/summary
+- Search Central「Ranking」ドキュメントセクション新設 (2026-11-24): 「Our principles for ranking results」「How to stay informed about ranking updates」「Submit feedback about ranking changes」の3ページを追加。新ランキング要因の発表ではなく既存ガイダンス・通知プロセスの整理と報じられている。UK CMAのフェアランキング規則 (施行2026-12-17) への対応が背景との報道があるが、これは外部メディアの見立てでGoogle公式の意図表明ではない [公式] (変更履歴: https://developers.google.com/search/updates)
 - Google Search Central on X (@googlesearchc): https://x.com/googlesearchc
 - Google SearchLiaison on X (@searchliaison, Danny Sullivan運営): https://x.com/searchliaison
 - Google Search Central LinkedIn (2024-06開設): https://www.linkedin.com/showcase/googlesearchcentral/ / 開設アナウンス: https://developers.google.com/search/blog/2024/06/linkedin-we-are-here
