@@ -82,8 +82,8 @@ REFERENCE_MATERIALS: list[tuple[str, list[tuple[str, str, str]]]] = [
          "Google独占禁止法裁判 (2023年) の司法省公式資料。NavBoost・Glue等の内部システム名が証言で明らかになった"),
     ]),
     ("品質評価ガイドライン (QRG)", [
-        ("Search Quality Rater Guidelines 公式フルPDF (2025-09-11版)", "https://guidelines.raterhub.com/searchqualityevaluatorguidelines.pdf",
-         "Googleが検索品質評価者 (人間のレーター) 向けに配布している評価マニュアル本体。現行最新版"),
+        ("Search Quality Rater Guidelines 公式フルPDF (2026-12-10版)", "https://guidelines.raterhub.com/searchqualityevaluatorguidelines.pdf",
+         "Googleが検索品質評価者 (人間のレーター) 向けに配布している評価マニュアル本体。現行最新版 (全189ページ、2025-09-11版の182ページから7ページ追加)。クエリ解釈の明確化・複合クエリ向けガイダンス追加・歴史的コンテンツのHigh/Highest評価維持の明記が主な変更点。Googleは評価基準自体への変更はない軽微な改訂と説明"),
         ("2023-11 改訂の公式アナウンス", "https://developers.google.com/search/blog/2023/11/search-quality-rater-guidelines-update",
          "2023-11のQRG改訂内容 (Needs Met定義の簡素化等) についてのGoogle公式ブログ発表"),
     ]),
@@ -122,6 +122,8 @@ REFERENCE_MATERIALS: list[tuple[str, list[tuple[str, str, str]]]] = [
          "ユーザーが特定サイトを『優先ソース』として選べる新機能の公式説明ページ"),
         ("Creating Helpful, Reliable, People-First Content", "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
          "Helpful Content (ユーザー第一のコンテンツ) の定義そのものを説明する公式ページ"),
+        ("Search Central「Ranking」セクション新設 (2026-11-24)", "https://developers.google.com/search/updates",
+         "「ランキング結果の原則」「ランキング更新情報の入手方法」「ランキング変更へのフィードバック送信」の3ページが新設されたことを示す公式ドキュメント変更履歴。新たなランキング要因の発表ではなく既存ガイダンスの整理とされる。UK CMAのフェアランキング規則 (施行2026-12-17) との関連は報道側の見立てで、Google公式の意図表明としては未確認"),
     ]),
     ("Search Central サポート", [
         ("Google SEO Help and Support", "https://developers.google.com/search/help",
