@@ -82,10 +82,12 @@ REFERENCE_MATERIALS: list[tuple[str, list[tuple[str, str, str]]]] = [
          "Google独占禁止法裁判 (2023年) の司法省公式資料。NavBoost・Glue等の内部システム名が証言で明らかになった"),
     ]),
     ("品質評価ガイドライン (QRG)", [
-        ("Search Quality Rater Guidelines 公式フルPDF (2025-09-11版)", "https://guidelines.raterhub.com/searchqualityevaluatorguidelines.pdf",
-         "Googleが検索品質評価者 (人間のレーター) 向けに配布している評価マニュアル本体。現行最新版"),
+        ("Search Quality Rater Guidelines 公式フルPDF (2026-12-10版)", "https://guidelines.raterhub.com/searchqualityevaluatorguidelines.pdf",
+         "Googleが検索品質評価者 (人間のレーター) 向けに配布している評価マニュアル本体。現行最新版。前版 (2025-09-11, 182ページ) から189ページに拡大し、マルチパートクエリへのガイダンス等を追加 (Google公式は「minor update」で評価基準に変更なしと説明)"),
         ("2023-11 改訂の公式アナウンス", "https://developers.google.com/search/blog/2023/11/search-quality-rater-guidelines-update",
          "2023-11のQRG改訂内容 (Needs Met定義の簡素化等) についてのGoogle公式ブログ発表"),
+        ("Search Engine Journal『2026-12 QRG改訂は本当にminorか』分析記事", "https://www.searchenginejournal.com/googles-quality-rater-guidelines-update-is-not-minor-as-claimed-4-changes-compared/601673/",
+         "2026-12-10のQRG改訂について、Google公式の「minor」という説明に対し、新設のマルチパートクエリ条項 (12.7.6) 等を根拠に異を唱える専門家による比較分析記事"),
     ]),
     ("Mark Williams-Cook (VRP)", [
         ("Candour『Google exploit data discussion』(開示元本人による解説)", "https://withcandour.co.uk/blog/google-exploit-data-discussion",
@@ -114,6 +116,10 @@ REFERENCE_MATERIALS: list[tuple[str, list[tuple[str, str, str]]]] = [
     ("Search Central ドキュメント", [
         ("Search Central ドキュメントトップ", "https://developers.google.com/search/docs?hl=ja",
          "クロール・インデックス・ランキング等、SEO技術情報を網羅する公式ドキュメント集"),
+        ("Google Search Ranking Hub (2026-11新設)", "https://developers.google.com/search/docs/ranking",
+         "ランキングシステムの解説・アップデート情報・フィードバック窓口を一元化した公式ハブページ。2026-11-24公開"),
+        ("Our Principles for Ranking Results (2026-11)", "https://developers.google.com/search/docs/ranking/principles-for-ranking-results",
+         "Googleが初めて明文化したランキングの3原則 (ユーザー第一・全結果タイプで一貫したシステム・厳格なテスト) を説明する公式ページ。具体的なランキング要因の開示はなく理念レベルの文書"),
         ("AI Features and Your Website", "https://developers.google.com/search/docs/appearance/ai-features",
          "AI Overviews / AI Modeに表示されるための特別な追加対策は不要と明言する公式一次情報"),
         ("Optimizing for Generative AI Features", "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
