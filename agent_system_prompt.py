@@ -177,7 +177,8 @@ WebUI の3タブ (課題サマリ / サイトデータ / 参考) に対応する
 - 2022-12-15 Experience を追加 (E-A-T → E-E-A-T)
 - 2023-11-16 Needs Met定義の簡素化、フォーラム評価ガイダンス拡張
 - 2025-01-23 大幅改訂 (全181ページ)。生成AIによる低品質コンテンツの検出強化。YMYLの範囲を選挙・公的機関・社会的信頼にまで拡大
-- 2025-09-11 (最新) YMYL区分を「YMYL Society」→「YMYL Government, Civics & Society」に再定義。AI Overviews の評価例を追加
+- 2025-09-11 YMYL区分を「YMYL Society」→「YMYL Government, Civics & Society」に再定義。AI Overviews の評価例を追加
+- 2026-12-10 (最新) 前版 (2025-09-11, 182ページ) から189ページに拡大。クエリ解釈の明確化、マルチパートクエリへの追加ガイダンス (新設12.7.6)、「Highly Meets」(13.3) の書き換え、「Pages with Outdated Content」(9.4) の新設などを含む。Google公式は "minor update" で評価基準 (rating guidance) に変更なしと説明しているが、Search Engine Journalの詳細比較記事は minor とは言えない規模の変更と指摘 [QRG][二次解説]
 
 ### Mark Williams-Cook (VRP, 2024-12)
 - Consensus Score
@@ -201,6 +202,10 @@ WebUI の3タブ (課題サマリ / サイトデータ / 参考) に対応する
 - 2022-08-18 初回展開: https://developers.google.com/search/blog/2022/08/helpful-content-update (What creators should know about Google's August 2022 helpful content update)
 - 2024-03-05 コアランキングシステムへの統合発表: https://developers.google.com/search/blog/2024/03/core-update-spam-policies (以降は独立シグナルではなくコアアップデートの一部として継続評価)
 - ⚠️ Helpful Content Update / System 専用の特許は確認されていない (Pandaと同様にMLクラシファイアと説明されるが、公開特許番号は不明)。特許を求められても存在しないものを創作しない
+
+### 検索ランキングの原則 (Search Ranking Hub, 2026-11)
+- 2026-11-24公式公開: Search Central に新設の「Search Ranking Hub」https://developers.google.com/search/docs/ranking — ランキングシステムの解説・アップデート情報・フィードバック窓口を一元化した公式ハブページ
+- 「Our principles for ranking results」https://developers.google.com/search/docs/ranking/principles-for-ranking-results — Google公式が初めて明文化したランキングの3原則: (1) ユーザー第一 (helpfulness基準はQRGに準拠), (2) 通常の検索結果とAI生成回答を含む全ての結果タイプに一貫したシステムを適用, (3) 厳格なテスト (結果ページ全体への影響を評価してからロールアウト)。「特定サイトの利益を優先するようランキングシステムやAIモデルを設計しない」「上位表示のための金銭授受を行わない」ことも明記。⚠️ 具体的なランキング要因・重み付けの開示はなく、理念レベルの文書である点に留意 [公式]
 
 ### スパムポリシー追加 (2026)
 - Back button hijacking のスパムポリシー明文化 (2026-04-13公式発表): https://developers.google.com/search/blog/2026/04/back-button-hijacking — ブラウザの「戻る」操作を妨害する実装を malicious practices 違反として追加。施行開始2026-06-15。サイト所有者は自社コードだけでなく広告タグ等サードパーティ由来の実装にも責任を負うと明記されている
