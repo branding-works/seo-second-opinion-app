@@ -177,7 +177,8 @@ WebUI の3タブ (課題サマリ / サイトデータ / 参考) に対応する
 - 2022-12-15 Experience を追加 (E-A-T → E-E-A-T)
 - 2023-11-16 Needs Met定義の簡素化、フォーラム評価ガイダンス拡張
 - 2025-01-23 大幅改訂 (全181ページ)。生成AIによる低品質コンテンツの検出強化。YMYLの範囲を選挙・公的機関・社会的信頼にまで拡大
-- 2025-09-11 (最新) YMYL区分を「YMYL Society」→「YMYL Government, Civics & Society」に再定義。AI Overviews の評価例を追加
+- 2025-09-11 YMYL区分を「YMYL Society」→「YMYL Government, Civics & Society」に再定義。AI Overviews の評価例を追加
+- 2026-12-10 (最新) 約15ヶ月ぶりの改訂、全189ページ (2025-09-11版の182ページから増加)。Google公式は「minor」な更新と説明し、クエリ解釈の明確化とマルチパートクエリ (複数の意図を含む質問) 向けのガイダンス追加と発表。Search Engine Journal 等は新設のマルチパートクエリ節や「Highly Meets」判定節の書き直しを報告し、2026-12コアアップデート (より長く複雑な質問の理解・ランキング改善) と関連づけている。節番号・詳細な文言は二次情報源によるもので未確認 [QRG][二次解説]
 
 ### Mark Williams-Cook (VRP, 2024-12)
 - Consensus Score
@@ -196,6 +197,7 @@ WebUI の3タブ (課題サマリ / サイトデータ / 参考) に対応する
 - iPullRank Mike King "Rank Revolution"
 - robots.txt の AI クローラー扱い: GPTBot, Google-Extended, ClaudeBot, PerplexityBot, CCBot
 - AI Mode and AI Overviews updates to explore the web (2026-10, 公式ブログ): https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/ — インラインリンク表示の継続的な増加、回答上部での「最も直接的に完了できるサイト」のテスト表示 (理由の文脈付き)、Preferred Sources 利用拡大 (年初比7倍超) を発表。Search Console の AI 経由クリックデータは依然非公開で、今後指標を追加予定とGoogleは述べている
+- How people searched in new ways in 2026 (2026-12-09, Liz Reid / VP of Google Search, 公式ブログ): https://blog.google/products-and-platforms/products/search/how-people-searched-in-new-ways-in-2026/ — 15単語を超える長いクエリが「tripled (3倍)」に増加、AI Mode内のフォローアップ質問数が年初比2倍超、「いつもの」等パーソナルコンテキストを伴うクエリが年初比5倍超に増加と発表。⚠️ いずれも倍率のみの公開でベースラインの実数は非公開のため、変化の規模そのものは検証不能 [Googler発言]
 
 ### Helpful Content Update / System (公式アナウンス)
 - 2022-08-18 初回展開: https://developers.google.com/search/blog/2022/08/helpful-content-update (What creators should know about Google's August 2022 helpful content update)

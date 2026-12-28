@@ -82,8 +82,8 @@ REFERENCE_MATERIALS: list[tuple[str, list[tuple[str, str, str]]]] = [
          "Google独占禁止法裁判 (2023年) の司法省公式資料。NavBoost・Glue等の内部システム名が証言で明らかになった"),
     ]),
     ("品質評価ガイドライン (QRG)", [
-        ("Search Quality Rater Guidelines 公式フルPDF (2025-09-11版)", "https://guidelines.raterhub.com/searchqualityevaluatorguidelines.pdf",
-         "Googleが検索品質評価者 (人間のレーター) 向けに配布している評価マニュアル本体。現行最新版"),
+        ("Search Quality Rater Guidelines 公式フルPDF (2026-12-10版)", "https://guidelines.raterhub.com/searchqualityevaluatorguidelines.pdf",
+         "Googleが検索品質評価者 (人間のレーター) 向けに配布している評価マニュアル本体。現行最新版。全189ページ (2025-09-11版の182ページから増加)。約15ヶ月ぶりの改訂で、Google公式は「minor」と説明しつつマルチパートクエリ向けガイダンス追加等を発表"),
         ("2023-11 改訂の公式アナウンス", "https://developers.google.com/search/blog/2023/11/search-quality-rater-guidelines-update",
          "2023-11のQRG改訂内容 (Needs Met定義の簡素化等) についてのGoogle公式ブログ発表"),
     ]),
@@ -110,6 +110,8 @@ REFERENCE_MATERIALS: list[tuple[str, list[tuple[str, str, str]]]] = [
          "ブラウザの『戻る』ボタン操作を妨害する実装を spam policies の malicious practices 違反として新たに明文化した公式発表。施行開始は2026-06-15、サイト所有者は自社コードだけでなく広告タグ等サードパーティ由来の実装にも責任を負うと明記"),
         ("AI Mode and AI Overviews updates to explore the web (2026-10)", "https://blog.google/products-and-platforms/products/search/updates-ai-mode-overviews-explore-web/",
          "AI Mode / AI Overviews でのインラインリンク表示の継続的な増加、回答上部での『最も直接的に完了できるサイト』テスト表示、Preferred Sources 利用拡大 (年初比7倍超) 等を発表した Google 公式ブログ記事"),
+        ("How people searched in new ways in 2026 (2026-12, Liz Reid)", "https://blog.google/products-and-platforms/products/search/how-people-searched-in-new-ways-in-2026/",
+         "Google Search担当VP Liz Reidによる年次まとめ公式ブログ。15単語超の長いクエリが3倍に増加、AI Modeのフォローアップ質問数が年初比2倍超、パーソナルコンテキストを伴うクエリ(『いつもの』等)が5倍超に増加と発表。倍率のみの公開でベースラインの実数は非公開"),
     ]),
     ("Search Central ドキュメント", [
         ("Search Central ドキュメントトップ", "https://developers.google.com/search/docs?hl=ja",
